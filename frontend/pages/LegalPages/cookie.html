@@ -3,13 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Super Stationery</title>
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="/frontend/styles/cookie.css">
+  <title>Cookie Policy | Super Stationery</title>
+  <link rel="stylesheet" href="../../styles/cookie.css">
 </head>
 <body>
 
@@ -18,13 +13,121 @@
     <div class="circle circle-2"></div>
   </div>
 
-  <aside class="cookie-notice" id="cookieBanner" role="dialog" aria-live="polite">
-    <p>
-      Please accept the cookie notice to be able to proceed with the website.
-    </p>
-    <button type="button" id="acceptBtn">Accept All Cookies</button>
-  </aside>
+  <header class="header">
+    <a href="../index.html" class="back-link">&larr; Back to Shop</a>
+    <h1 class="page-title">Cookie Policy</h1>
+    <p class="subtitle">How Super Stationery uses digital crumbs to keep your pens ink-ready.</p>
+  </header>
 
-  <script src="/frontend/scripts/"></script>
+  <main class="content-container">
+    <!-- Intro Card -->
+    <section class="glass-card">
+      <h2>What Are Cookies?</h2>
+      <p>
+        Cookies are tiny text files stored on your device when you browse our boutique. Just like a bookmark keeps your spot in a luxury leather journal, our cookies remember your stationery preferences, your shopping cart, and ensure our Arndale stock status updates in real time.
+      </p>
+    </section>
+
+    <!-- Why We Use Cookies -->
+    <section class="glass-card">
+      <h2>Why We Use Them</h2>
+      <div class="cookie-reasons">
+        <div class="reason-item">
+          <h3>Essential Ink</h3>
+          <p>Strictly necessary cookies that keep your basket intact and securely process fountain pen purchases.</p>
+        </div>
+        <div class="reason-item">
+          <h3>Paper Preferences</h3>
+          <p>Remembers whether you favor fountain-friendly dot grid, lined, or blank Japanese notebooks.</p>
+        </div>
+        <div class="reason-item">
+          <h3>Arndale Analytics</h3>
+          <p>Helps us understand which boutique aisles and pen displays get the most foot traffic online.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cookie Breakdown Table -->
+    <section class="glass-card">
+      <h2>Cookies In Use</h2>
+      <div class="table-wrapper">
+        <table class="cookie-table">
+          <thead>
+            <tr>
+              <th>Cookie Name</th>
+              <th>Category</th>
+              <th>Purpose</th>
+              <th>Expiry</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>ink_cart_session</code></td>
+              <td>Essential</td>
+              <td>Holds the notebooks and pens currently inside your shopping cart.</td>
+              <td>Session</td>
+            </tr>
+            <tr>
+              <td><code>nib_pref_width</code></td>
+              <td>Preferences</td>
+              <td>Stores your default fountain pen nib preference (Extra Fine to Broad).</td>
+              <td>30 Days</td>
+            </tr>
+            <tr>
+              <td><code>arndale_aisle_stats</code></td>
+              <td>Analytics</td>
+              <td>Tracks how visitors navigate between desk accessories and stationery.</td>
+              <td>7 Days</td>
+            </tr>
+            <tr>
+              <td><code>paper_gsm_weight</code></td>
+              <td>Functional</td>
+              <td>Filters collection pages to your preferred paper thickness (80gsm - 160gsm).</td>
+              <td>1 Year</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Interactive Preferences Form -->
+    <section class="glass-card">
+      <h2>Your Preferences</h2>
+      <p class="preferences-desc">Toggle the types of cookies you want enabled during your visit:</p>
+
+      <div class="toggle-group">
+        <div class="toggle-row">
+          <div>
+            <strong>Strictly Essential</strong>
+            <p>Required for basic cart operations and secure checkouts.</p>
+          </div>
+          <input type="checkbox" checked disabled>
+        </div>
+
+        <div class="toggle-row">
+          <div>
+            <strong>Paper & Nib Preferences</strong>
+            <p>Saves your preferred stationery specifications across sessions.</p>
+          </div>
+          <input type="checkbox" id="prefCookies" checked>
+        </div>
+
+        <div class="toggle-row">
+          <div>
+            <strong>Boutique Analytics</strong>
+            <p>Helps us curate better stationery selections based on visitor habits.</p>
+          </div>
+          <input type="checkbox" id="analyticsCookies">
+        </div>
+      </div>
+
+      <div class="btn-wrap">
+        <button type="button" id="savePreferencesBtn" class="action-btn">Save Cookie Settings</button>
+        <span id="saveMessage" class="status-msg"></span>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../scripts/cookie.js"></script>
 </body>
 </html>
