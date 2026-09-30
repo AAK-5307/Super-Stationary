@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy | Super Stationery</title>
+  <link rel="stylesheet" href="../../styles/cookie.css">
+</head>
+<body>
+
+  <div class="background-circles">
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+  </div>
+
+  <header class="header">
+    <a href="../index.html" class="back-link">&larr; Back to Shop</a>
+    <h1 class="page-title">Privacy Policy</h1>
+    <p class="subtitle">Transparency on how your personal information is collected, used, and safeguarded.</p>
+  </header>
+
+  <main class="content-container">
+    <section class="glass-card">
+      <h2>Information We Collect</h2>
+      <p>
+        Super Stationery collects minimal customer information necessary to provide luxury writing supplies, dispatch parcels from our Arndale store, and offer customer service for bespoke stationery orders.
+      </p>
+    </section>
+
+    <section class="glass-card">
+      <h2>Collection Methods</h2>
+      <div class="cookie-reasons">
+        <div class="reason-item">
+          <h3>Checkout Information</h3>
+          <p>Names, billing addresses, and contact numbers gathered during order processing.</p>
+        </div>
+        <div class="reason-item">
+          <h3>Boutique Workshop Bookings</h3>
+          <p>Participant contact details provided when enrolling in pen-tuning sessions.</p>
+        </div>
+        <div class="reason-item">
+          <h3>Technical Telemetry</h3>
+          <p>Browser version and general device viewport details to optimize storefront displays.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="glass-card">
+      <h2>Data Sharing & Processors</h2>
+      <div class="table-wrapper">
+        <table class="cookie-table">
+          <thead>
+            <tr>
+              <th>Entity</th>
+              <th>Role</th>
+              <th>Data Shared</th>
+              <th>Location</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Royal Mail / DPD</td>
+              <td>Logistics Partner</td>
+              <td>Customer Name, Shipping Address</td>
+              <td>United Kingdom</td>
+            </tr>
+            <tr>
+              <td>Stripe Payments</td>
+              <td>Payment Gateway</td>
+              <td>Encrypted Payment Tokens</td>
+              <td>Global / UK Compliant</td>
+            </tr>
+            <tr>
+              <td>Manchester Arndale Ops</td>
+              <td>Collection Hub</td>
+              <td>Click-and-Collect Order ID</td>
+              <td>Manchester, UK</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="glass-card">
+      <h2>Privacy Preferences</h2>
+      <p class="preferences-desc">Choose which optional data streams Super Stationery can log:</p>
+      <div class="toggle-group">
+        <div class="toggle-row">
+          <div>
+            <strong>Transactional Notifications</strong>
+            <p>Order confirmations, dispatch emails, and digital receipts.</p>
+          </div>
+          <input type="checkbox" checked disabled>
+        </div>
+        <div class="toggle-row">
+          <div>
+            <strong>Bespoke Stationery Announcements</strong>
+            <p>Direct mail updates on Japanese limited-edition notebook restocks.</p>
+          </div>
+          <input type="checkbox" id="prefCookies" checked>
+        </div>
+        <div class="toggle-row">
+          <div>
+            <strong>Anonymous Shopping Analytics</strong>
+            <p>Usage figures on product filtering and site navigation flow.</p>
+          </div>
+          <input type="checkbox" id="analyticsCookies">
+        </div>
+      </div>
+      <div class="btn-wrap">
+        <button type="button" id="savePreferencesBtn" class="action-btn">Update Privacy Settings</button>
+        <span id="saveMessage" class="status-msg"></span>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../scripts/cookie.js"></script>
+</body>
+</html>

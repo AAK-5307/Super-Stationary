@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GDPR Compliance | Super Stationery</title>
+  <link rel="stylesheet" href="../../styles/cookie.css">
+</head>
+<body>
+
+  <div class="background-circles">
+    <div class="circle circle-1"></div>
+    <div class="circle circle-2"></div>
+  </div>
+
+  <header class="header">
+    <a href="../index.html" class="back-link">&larr; Back to Shop</a>
+    <h1 class="page-title">GDPR Compliance</h1>
+    <p class="subtitle">How Super Stationery protects your personal data under UK and EU law.</p>
+  </header>
+
+  <main class="content-container">
+    <section class="glass-card">
+      <h2>Your Data Rights</h2>
+      <p>
+        Under the General Data Protection Regulation (GDPR), you have the right to access, rectify, erase, or restrict the processing of your personal information collected during your visits to our Manchester Arndale boutique and online store.
+      </p>
+    </section>
+
+    <section class="glass-card">
+      <h2>Lawful Basis for Processing</h2>
+      <div class="cookie-reasons">
+        <div class="reason-item">
+          <h3>Order Fulfillment</h3>
+          <p>We process shipping addresses and payment details strictly to dispatch your stationery orders.</p>
+        </div>
+        <div class="reason-item">
+          <h3>Customer Consent</h3>
+          <p>We only deliver newsletters and stock alert notifications when explicitly requested by you.</p>
+        </div>
+        <div class="reason-item">
+          <h3>Legitimate Interests</h3>
+          <p>Anonymized transaction logs are evaluated to ensure stock availability inside the boutique.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="glass-card">
+      <h2>Data Subject Requests</h2>
+      <div class="table-wrapper">
+        <table class="cookie-table">
+          <thead>
+            <tr>
+              <th>Right</th>
+              <th>Description</th>
+              <th>Processing Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Right to Access</td>
+              <td>Obtain an export of all customer profile records held by Super Stationery.</td>
+              <td>Within 30 Days</td>
+            </tr>
+            <tr>
+              <td>Right to Erasure</td>
+              <td>Request the deletion of your online boutique account and preferences.</td>
+              <td>Within 14 Days</td>
+            </tr>
+            <tr>
+              <td>Data Portability</td>
+              <td>Receive your purchase history and registered preferences in JSON format.</td>
+              <td>Within 30 Days</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="glass-card">
+      <h2>Manage Your GDPR Data</h2>
+      <p class="preferences-desc">Select an action below to submit a formal data privacy request:</p>
+      <div class="toggle-group">
+        <div class="toggle-row">
+          <div>
+            <strong>Request Complete Data Archive</strong>
+            <p>Download all personal details and order logs associated with your email.</p>
+          </div>
+          <input type="checkbox" id="prefCookies">
+        </div>
+        <div class="toggle-row">
+          <div>
+            <strong>Revoke Marketing Communication Consent</strong>
+            <p>Unsubscribe from new ink releases, workshop notices, and product alerts.</p>
+          </div>
+          <input type="checkbox" id="analyticsCookies">
+        </div>
+      </div>
+      <div class="btn-wrap">
+        <button type="button" id="savePreferencesBtn" class="action-btn">Submit Request</button>
+        <span id="saveMessage" class="status-msg"></span>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../scripts/cookie.js"></script>
+</body>
+</html>
