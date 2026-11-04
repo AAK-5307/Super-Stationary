@@ -1,69 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product Overview</title>
-    <link rel="stylesheet" href="../styles/product.css">
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | Super Stationery</title><link rel="stylesheet" href="../styles/index.css">
 </head>
 <body>
-    <div class="background-circles">
-        <div class="circle circle-1"></div>
-        <div class="circle circle-2"></div>
-    </div>
-
-    <div class="container">
-        <div class="">
-            <img src="#" alt="logo">
-            <h1 class="title">Product Overview</h1>
-        </div>
-
-        <div class="nav">
-            <a class="nav-item" href="../pages/index.html">Home</a>
-            <a class="nav-item" href="../pages/about.html">About Us</a>
-            <a class="nav-item" href="../pages/product.html">Product Overview</a>
-            <a class="nav-item" href="../pages/booking.html">Event Booking</a>
-            <a class="nav-item" href="../pages/contact.html">Contact Us</a>
-        </div>
-        
-        <div class="carousel-container">
-            <div class="carousel-track">
-                <!-- Slide 1 -->
-                <div class="carousel-slide active">
-                    <div class="slide-content">
-                        <h3>Japanese Fountain Pens</h3>
-                        <p>Precision-engineered gold and steel nibs for effortless ink flow.</p>
-                    </div>
-                </div>
-
-                <!-- Slide 2 -->
-                <div class="carousel-slide">
-                    <div class="slide-content">
-                        <h3>Archival Leather Journals</h3>
-                        <p>160gsm fountain-pen friendly paper bound in buttery full-grain hide.</p>
-                    </div>
-                </div>
-
-                <!-- Slide 3 -->
-                <div class="carousel-slide">
-                    <div class="slide-content">
-                        <h3>Solid Brass Desk Accessories</h3>
-                        <p>Heavyweight rulers, pen trays, and pencil sharpeners built to last lifetimes.</p>
-                    </div>
-                </div>
-
-                <!-- Arrow buttons -->
-                 <button class="carousel-btn prev-btn" aria-label="Previous Slide">&#10094;</button>
-                 <button class="carousel-btn next-btn" aria-label="Next Slide">&#10095;</button>
-
-                <!-- Dots Indicitor -->
-                 <div class="carousel-dots">
-                    <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
-                    <button class="dot" data-slide="1" aria-label="Slide 2"></button>
-                    <button class="dot" data-slide="2" aria-label="Slide 3"></button>
-                 </div>
-            </div>
-        </div>
-    </div>
+<div class="container">
+    <header class="site-header"><a class="brand" href="index.html">Super Stationery</a><h1 class="title">Tools worth reaching for.</h1><p class="subtitle">A focused selection of everyday essentials and special pieces.</p></header>
+    <nav class="nav" aria-label="Main navigation"><a class="nav-item" href="index.html">Home</a><a class="nav-item" href="about.html">About</a><a class="nav-item active" href="product.html">Products</a><a class="nav-item" href="booking.html">Workshops</a><a class="nav-item" href="contact.html">Contact</a></nav>
+    <main>
+        <section class="carousel-container" aria-label="Featured products">
+            <article class="carousel-slide active"><span class="card-label">Featured 01</span><h2>Japanese fountain pens</h2><p>Precision-engineered nibs with an effortless, consistent ink flow.</p></article>
+            <article class="carousel-slide"><span class="card-label">Featured 02</span><h2>Archival leather journals</h2><p>Fountain-pen-friendly paper bound in durable full-grain leather.</p></article>
+            <article class="carousel-slide"><span class="card-label">Featured 03</span><h2>Solid brass desk tools</h2><p>Weighty rulers, trays, and sharpeners designed to last.</p></article>
+            <button class="carousel-btn prev-btn" aria-label="Previous product">&#10094;</button><button class="carousel-btn next-btn" aria-label="Next product">&#10095;</button>
+            <div class="carousel-dots"><button class="dot active" data-slide="0" aria-label="Product 1"></button><button class="dot" data-slide="1" aria-label="Product 2"></button><button class="dot" data-slide="2" aria-label="Product 3"></button></div>
+        </section>
+    </main>
+    <footer class="footer"><p>&copy; 2026 Super Stationery. All rights reserved.</p><div class="footer-links"><a href="LegalPages/termsandconditions.html">Terms</a><a href="LegalPages/privacy.html">Privacy</a><a href="LegalPages/cookie.html">Cookies</a><a href="LegalPages/gdpr.html">GDPR</a></div></footer>
+</div>
+<script src="../scripts/product.js"></script>
 </body>
 </html>

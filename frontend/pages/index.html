@@ -3,54 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../styles/styles.css">
-    <title>Home Page</title>
+    <link rel="stylesheet" href="../styles/index.css">
+    <title>Super Stationery | Home</title>
 </head>
 <body>
-    <div class="background-circles">
-        <div class="circle circle-1"></div>
-        <div class="circle circle-2"></div>
-    </div>
-
     <div class="container">
-        <div class="">
-                <img src="#" class="logo">
-                <h1 class="title">Super Stationery</h1>
-            <br>
-
-            <div class="nav">
-                <a class="nav-item" href="../pages/index.html">Home Page</a>
-                <a class="nav-item" href="../pages/about.html">About Us</a>
-                <a class="nav-item" href="../pages/product.html">Product Overview</a>
-                <a class="nav-item" href="../pages/booking.html">Event Booking</a>
-                <a class="nav-item" href="../pages/contact.html">Contact Us</a>
-            </div>
-
-        <div class="main">
+        <header class="site-header">
+            <a class="brand" href="index.html">Super Stationery</a>
+            <h1 class="title">Thoughtful tools for everyday ideas.</h1>
+            <p class="subtitle">Premium paper goods and writing instruments, carefully chosen in the heart of Manchester.</p>
+        </header>
+        <nav class="nav" aria-label="Main navigation">
+            <a class="nav-item active" href="index.html">Home</a>
+            <a class="nav-item" href="about.html">About</a>
+            <a class="nav-item" href="product.html">Products</a>
+            <a class="nav-item" href="booking.html">Workshops</a>
+            <a class="nav-item" href="contact.html">Contact</a>
+        </nav>
+        <main class="main">
+            <section class="content-card">
             <p>Tucked inside the lively bustle of Manchester Arndale, 
                 Super Stationery is a haven for writers, creatives, and design enthusiasts seeking premium paper goods and fine writing instruments. 
                 The boutique showcases an expertly curated collection of archival-grade notebooks, buttery fountain pens, precision desk accessories, and artisanal craft supplies sourced from top-tier makers worldwide. 
                 Whether you are hunting for an heirloom-worthy planner, a refined gift, or simply elevated everyday essentials for the office, Super Stationery pairs timeless craftsmanship with an exceptional shopping experience in the heart of the city.</p>
 
+            </section>
             <div class="map-container">
-                <iframe 
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2374.162236279841!2d-2.2441065232600037!3d53.48343097232937!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487bb1c72a8d9f91%3A0x7bf843ba8e3cd5e4!2sManchester%20Arndale%2C%20Manchester%20M4%203AD!5e0!3m2!1sen!2suk!4v1790758263400!5m2!1sen!2suk" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
-                    width="100%"
-                    height="100%"
-                    style="border: 0;"
-                    loading="lazy">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2374.162236279841!2d-2.2441065232600037!3d53.48343097232937!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487bb1c72a8d9f91%3A0x7bf843ba8e3cd5e4!2sManchester%20Arndale%2C%20Manchester%20M4%203AD!5e0!3m2!1sen!2suk!4v1790758263400!5m2!1sen!2suk"
+                    title="Find Super Stationery in Manchester Arndale"
+                    allowfullscreen
+                    loading="lazy"
+                    referrerpolicy="strict-origin-when-cross-origin">
                 </iframe>
             </div>
-        </div>
-
+        </main>
         <div class="cookie-notice" id="cookieBanner">
             <p>Please accept the cookie notice to be able to proceed with the website:</p>
             <button type="button" onclick="acceptCookies()">Accept All Cookies</button>
         </div>
-
-        </div>
-
-
         <footer class="footer">
             <div class="footer-item">
                 <p>&copy; 2026 Super Stationery. All rights reserved.</p>
