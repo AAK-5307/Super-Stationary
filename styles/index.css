@@ -107,6 +107,17 @@ main { flex: 1; padding: 56px 0; }
 }
 .button:hover { background: #245342; }
 
+.feedback-card { padding-bottom: clamp(24px, 5vw, 40px); }
+.feedback-intro { margin-bottom: 24px; }
+.feedback-frame {
+  height: 720px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+}
+.feedback-frame iframe { width: 100%; height: 100%; border: 0; }
+
 .carousel-container { position: relative; min-height: 280px; padding: 48px 72px 64px; background: var(--accent-soft); border-radius: 12px; }
 .carousel-slide { display: none; text-align: center; }
 .carousel-slide.active { display: block; }
@@ -131,6 +142,7 @@ main { flex: 1; padding: 56px 0; }
   main { padding: 32px 0; }
   .grid { grid-template-columns: 1fr; }
   .map-container { height: 280px; }
+  .feedback-frame { height: 820px; }
   .carousel-container { padding: 36px 48px 64px; }
   .image-showcase { grid-template-columns: 1fr; }
   .showcase-feature { min-height: 280px; }
