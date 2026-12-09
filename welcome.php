@@ -21,14 +21,15 @@ if(!isset($_SESSION["loggedin"]) || $_SESSION["loggedin"] !== true){
 <body class="auth-page">
     <div class="wrapper">
         <a class="auth-brand" href="index.html">Super Stationery</a>
-        <h1>Hi, <?php echo htmlspecialchars($_SESSION["username"], ENT_QUOTES, 'UTF-8'); ?>.</h1>
+        <h1>You are logged in as, <?php echo htmlspecialchars(ucfirst(strtolower($_SESSION["username"])), ENT_QUOTES, 'UTF-8'); ?>.</h1>
         <p>Welcome to your Super Stationery account.</p>
         <div class="auth-actions">
-            <a href="reset-password.php" class="btn btn-warning">Reset your password</a><br>
+            <a href="shop.php" class="btn btn-primary">Go to the shop</a>
             <a href="active-session.php" class="btn btn-primary">Start Active Session</a>
+            <a href="reset-password.php" class="btn btn-warning">Reset your password</a><br>
             <a href="logout.php" class="btn btn-danger">Sign out</a>
         </div>
-        <a class="auth-back" href="index.html">Back to the shop</a>
+        <a class="auth-back" href="index.html">Back to home</a>
     </div>
 </body>
 </html>

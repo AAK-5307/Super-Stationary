@@ -22,6 +22,7 @@
         <a class="nav-item" href="../pages/booking.html">Workshops</a>
         <a class="nav-item" href="../pages/contact.html">Contact</a>
         <a class="nav-item" href="../pages/feedback.html">Feedback</a>
+        <a class="nav-item" href="../shop.php">Shop</a>
         <a class="nav-item active" href="forum.php" aria-current="page">Forum</a>
         <a class="nav-item" href="../welcome.php">Account</a>
         <a class="nav-item" href="../logout.php">Sign out</a>

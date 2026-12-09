@@ -131,7 +131,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
                 <input type="reset" class="btn btn-secondary" value="Reset">
             </div>
             <p>Already have an account? <a href="login.php">Login here</a>.</p>
-            <a class="auth-back" href="index.html">Back to the shop</a>
+            <a class="auth-back" href="index.html">Back to home</a>
         </form>
     </div>    
 </body>

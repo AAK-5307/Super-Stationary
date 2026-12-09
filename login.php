@@ -3,8 +3,15 @@
 session_start();
  
 
-if(isset($_SESSION["loggedin"]) && $_SESSION["loggedin"] === true){
-    header("location: welcome.php");
+if (
+    isset($_SESSION["loggedin"], $_SESSION["id"])
+    && $_SESSION["loggedin"] === true
+    && filter_var($_SESSION["id"], FILTER_VALIDATE_INT) !== false
+    && (int) $_SESSION["id"] > 0
+) {
+    $destination = !empty($_SESSION['shop_login_redirect']) ? 'shop.php' : 'welcome.php';
+    unset($_SESSION['shop_login_redirect']);
+    header("Location: " . $destination);
     exit;
 }
  
@@ -63,7 +70,9 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
                             $_SESSION["username"] = $username;                            
                             
 
-                            header("location: welcome.php");
+                            $destination = !empty($_SESSION['shop_login_redirect']) ? 'shop.php' : 'welcome.php';
+                            unset($_SESSION['shop_login_redirect']);
+                            header("Location: " . $destination);
                             exit;
                         } else{
 
@@ -124,7 +133,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
                 <input type="submit" class="btn btn-primary" value="Login">
             </div>
             <p>Don't have an account? <a href="register.php">Create an account</a>.</p>
-            <a class="auth-back" href="index.html">Back to the shop</a>
+            <a class="auth-back" href="index.html">Back to home</a>
         </form>
     </div>
 </body>

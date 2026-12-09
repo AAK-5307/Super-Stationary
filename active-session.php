@@ -21,7 +21,8 @@ if(!isset($_SESSION["loggedin"]) || $_SESSION["loggedin"] !== true){
 <body class="auth-page">
     <div class="wrapper">
         <a class="auth-brand" href="index.html">Super Stationery</a>
-        <h1>Hi, <?php echo htmlspecialchars($_SESSION["username"], ENT_QUOTES, 'UTF-8') ?>.</h1>
+        <h1>Hi, <?php echo htmlspecialchars(ucfirst(strtolower($_SESSION["username"])), ENT_QUOTES, 'UTF-8') ?>.</h1><br>
+        <a class
     </div>
 </body>
 </html>

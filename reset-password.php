@@ -97,7 +97,7 @@ if($_SERVER["REQUEST_METHOD"] == "POST"){
                 <a class="btn btn-secondary" href="welcome.php">Cancel</a>
             </div>
         </form>
-        <a class="auth-back" href="index.html">Back to the shop</a>
+        <a class="auth-back" href="index.html">Back to home</a>
     </div>    
 </body>
 </html>
