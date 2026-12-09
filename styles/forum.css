@@ -1,0 +1,22 @@
+.forum-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.forum-heading .section-heading { margin-bottom: 4px; }
+.forum-posts { display: grid; gap: 16px; }
+.forum-post { padding: 20px 0; border-top: 1px solid var(--line); }
+.forum-post h3 { font-size: 1.15rem; }
+.forum-post-meta { margin-top: 4px; color: var(--muted); font-size: 13px; }
+.forum-post-content { margin-top: 12px; overflow-wrap: anywhere; }
+.forum-message { margin-bottom: 18px; }
+.forum-message-error { color: #a12622; }
+.forum-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+.forum-actions a { color: var(--accent); }
+
+@media (max-width: 520px) {
+  .forum-heading { align-items: flex-start; flex-direction: column; }
+}
